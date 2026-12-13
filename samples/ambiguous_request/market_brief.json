@@ -1,0 +1,414 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "generated_at": "2026-12-12T18:47:54.936722+00:00",
+  "summary": "The hiring market for Software Engineers in Austin, Texas shows strong demand with 50 unique postings analysed and significant recent activity. Employers such as Elastic and Oracle Corporation are actively recruiting for senior roles, and salary data supports a middle 50 percent range between $138,750 and $197,000 annually. Top technical requirements center on languages like C++ and Python alongside cloud and database infrastructure skills.",
+  "demand_summary": {
+    "api_total_reported": 1060,
+    "postings_retrieved": 50,
+    "unique_postings_analysed": 50,
+    "duplicates_removed": 0,
+    "recent_postings_7d": 29,
+    "recent_postings_30d": 48,
+    "unknown_date_count": 0,
+    "location_distribution": {
+      "Bee Cave, Travis County": 35,
+      "Austin, Travis County": 10,
+      "Balcones, Travis County": 2,
+      "Tarrytown, Travis County": 2,
+      "Dessau, Travis County": 1
+    },
+    "category_distribution": {
+      "IT Jobs": 44,
+      "Engineering Jobs": 5,
+      "Part time Jobs": 1
+    },
+    "top_employers": [
+      {
+        "company": "Elastic",
+        "posting_count": 12,
+        "locations": [
+          "Bee Cave, Travis County"
+        ],
+        "job_titles": [
+          "Principal Software Engineer - Search Infra",
+          "Principal Software Engineer - Vector Search",
+          "Senior Software Engineer - Performance Tuning",
+          "Principal Software Engineer - Performance Tuning",
+          "Principal Software Engineer - Storage Engine"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5993502432?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=143F062D15A00E37DEAE033D9EA211AF161881F6",
+          "https://www.adzuna.com/land/ad/5993502929?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=CFC48408EA3402BB00CE815EBE30832C75976575",
+          "https://www.adzuna.com/land/ad/5993502952?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=93D269F7C53DA35572CB8DA0CDD24A277DA78FBB"
+        ]
+      },
+      {
+        "company": "Oracle Corporation",
+        "posting_count": 4,
+        "locations": [
+          "Bee Cave, Travis County"
+        ],
+        "job_titles": [
+          "Principal Platform Software Engineer",
+          "Senior Platform Software Engineer",
+          "Senior Software Engineer, Core Infrastructure",
+          "Senior Application Software Engineer, NetSuite SuiteBilling"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5989973342?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=EFC2A2323786B7266FDF7ED056E9DC8A0D0A0D77",
+          "https://www.adzuna.com/land/ad/5973283151?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=57C5002DEFA5F7C2E6857BECFF919DC50276F9E4",
+          "https://www.adzuna.com/land/ad/6000390924?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=610BFEC149054D3406B2FDDEB7682F532A717059"
+        ]
+      },
+      {
+        "company": "Procore",
+        "posting_count": 3,
+        "locations": [
+          "Bee Cave, Travis County"
+        ],
+        "job_titles": [
+          "Senior Principal Software Engineer, Ruby",
+          "Senior Software Engineer, AI Platform",
+          "Principal Software Engineer - Infrastructure Platform"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5983861164?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=0E915A38469B2F13FCC57070AB52C9D2EE30B7DF",
+          "https://www.adzuna.com/land/ad/5983862005?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=C275CC30AA5BAD6F0F8A3EC4C749C433DE1E0F87",
+          "https://www.adzuna.com/land/ad/5983861431?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=526FDBD496880D831B4C5DF210C01FD9B3377E0A"
+        ]
+      },
+      {
+        "company": "IBM",
+        "posting_count": 2,
+        "locations": [
+          "Austin, Travis County"
+        ],
+        "job_titles": [
+          "Confluent - Staff Software Engineer - Infrastructure",
+          "Confluent Senior Software Engineer II, Secure Compute"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5996272974?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+          "https://www.adzuna.com/land/ad/5996272946?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+        ]
+      },
+      {
+        "company": "Jobot",
+        "posting_count": 2,
+        "locations": [
+          "Austin, Travis County"
+        ],
+        "job_titles": [
+          "Software Engineer",
+          "Principal Software Engineer"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5975947797?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB",
+          "https://www.adzuna.com/land/ad/5994422570?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=63B44792F286656440A774E891C2791392ECF23C"
+        ]
+      },
+      {
+        "company": "Housecall Pro",
+        "posting_count": 2,
+        "locations": [
+          "Bee Cave, Travis County"
+        ],
+        "job_titles": [
+          "Architect Software Engineer",
+          "Senior Staff Software Engineer"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5994772344?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16",
+          "https://www.adzuna.com/land/ad/5994772126?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E"
+        ]
+      },
+      {
+        "company": "dbt Labs",
+        "posting_count": 2,
+        "locations": [
+          "Bee Cave, Travis County"
+        ],
+        "job_titles": [
+          "Staff Software Engineer",
+          "Senior Software Engineer, Orchestration"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5996233668?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=3DEFFA7812012CFBA687245655CD15B220ED94EE",
+          "https://www.adzuna.com/land/ad/5988225894?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=40AC158D593C42797A60AA3CA9BF05CACFA93097"
+        ]
+      },
+      {
+        "company": "Charles Schwab",
+        "posting_count": 2,
+        "locations": [
+          "Bee Cave, Travis County"
+        ],
+        "job_titles": [
+          "Java Software Engineer",
+          "Senior Software Engineer \u2013 Java & API Security"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5996234281?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F",
+          "https://www.adzuna.com/land/ad/5991300544?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=01EA821FD4F5CDBABC425E8D96E3AE8419576541"
+        ]
+      },
+      {
+        "company": "Apex Systems",
+        "posting_count": 2,
+        "locations": [
+          "Bee Cave, Travis County"
+        ],
+        "job_titles": [
+          "Senior Integration Software Engineer",
+          "Senior Software Engineer - Java, Google Cloud Platform"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/land/ad/5998555187?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=744AA0AD3B85667B5DBBE1204EB198EB71ECD8BF",
+          "https://www.adzuna.com/land/ad/5998545109?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=9F93169D2C364D520E2ED1E51BEB7B9E462D46C0"
+        ]
+      },
+      {
+        "company": "Emerson",
+        "posting_count": 2,
+        "locations": [
+          "Balcones, Travis County",
+          "Tarrytown, Travis County"
+        ],
+        "job_titles": [
+          "Software Engineer"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.com/details/5999307225?utm_medium=api&utm_source=f7f82bc8",
+          "https://www.adzuna.com/details/5998097841?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      }
+    ],
+    "undisclosed_company_count": 0,
+    "evidence_notes": [
+      "Analysed 50 unique postings out of 50 retrieved (0 duplicates removed).",
+      "The Jobs API reported 1,060 total matching listings across queried indices."
+    ]
+  },
+  "salary_summary": {
+    "currency": "USD",
+    "period": "annual",
+    "disclosed_count": 6,
+    "disclosed_percentage": 12.0,
+    "minimum": 109428.0,
+    "percentile_25": 138750.0,
+    "median": 169000.0,
+    "percentile_75": 197000.0,
+    "maximum": 299000.0,
+    "middle_50_range": "$138,750 \u2013 $197,000 (annual)",
+    "sufficient_data": true,
+    "conversion_notes": [
+      "Calculated statistics from 6 comparable USD annual posting(s) using posting midpoints for percentiles and observed min/max bounds."
+    ],
+    "excluded_count": 0,
+    "exclusion_reasons": []
+  },
+  "top_skills": [
+    {
+      "skill_name": "C++",
+      "posting_count": 6,
+      "percentage_of_postings": 12.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 6,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Python",
+      "posting_count": 5,
+      "percentage_of_postings": 10.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 5,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Linux",
+      "posting_count": 4,
+      "percentage_of_postings": 8.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 4,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Java",
+      "posting_count": 4,
+      "percentage_of_postings": 8.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 4,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "TypeScript",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "dbt",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Machine Learning",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Google Cloud",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "React",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "LLMs",
+      "posting_count": 1,
+      "percentage_of_postings": 2.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "CI/CD",
+      "posting_count": 1,
+      "percentage_of_postings": 2.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    }
+  ],
+  "insights": [
+    {
+      "finding": "High employer concentration for Software Engineers driven by enterprise tech companies in the Austin area.",
+      "confidence": "High",
+      "supporting_postings_count": 50,
+      "evidence": "Analysis of 50 unique postings reveals major hiring volume from companies like Elastic with 12 postings and Oracle Corporation with 4 postings.",
+      "source_urls": [
+        "https://www.adzuna.com/land/ad/5993502432?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=143F062D15A00E37DEAE033D9EA211AF161881F6",
+        "https://www.adzuna.com/land/ad/5989973342?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=EFC2A2323786B7266FDF7ED056E9DC8A0D0A0D77"
+      ]
+    },
+    {
+      "finding": "C++ and Python are the most frequently requested core programming skills across active job listings.",
+      "confidence": "Medium",
+      "supporting_postings_count": 11,
+      "evidence": "C++ is identified in 6 postings and Python in 5 postings within the extracted skill metrics.",
+      "source_urls": [
+        "https://www.adzuna.com/land/ad/5996272974?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+        "https://www.adzuna.com/land/ad/5975947797?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Senior Software Engineer",
+    "suggested_salary_band": "$138,750 \u2013 $197,000 (annual)",
+    "salary_band_supported": true,
+    "top_skills_to_highlight": [
+      "C++",
+      "Python",
+      "Java",
+      "Linux",
+      "Cloud-native infrastructure"
+    ],
+    "rationale": "With sufficient salary disclosure data indicating a median of $169,000 and a middle 50 range of $138,750 to $197,000, aligning compensation to this bracket is competitive. Highlighting core languages like C++ and Python directly addresses the prevalent technical demand observed in the market."
+  },
+  "hiring_outlook": {
+    "outlook": "Competitive",
+    "reason": "Strong recent posting velocity with 29 jobs posted in the last 7 days indicates robust market activity and heightened competition for top engineering talent."
+  },
+  "run_notes": {
+    "original_request": "Find engineers in Texas.",
+    "clarification_questions": [
+      "What specific engineering discipline are you looking for (e.g., Software, Mechanical, Civil)?",
+      "Which city or region in Texas would you like to target?"
+    ],
+    "clarification_answers": {
+      "What specific engineering discipline are you looking for (e.g., Software, Mechanical, Civil)?": "Software Engineer",
+      "Which city or region in Texas would you like to target?": "Austin, Texas"
+    },
+    "search_queries": [
+      "Attempt 1: Software Engineer @ Austin, Texas (country=us)"
+    ],
+    "search_attempts": 1,
+    "postings_retrieved": 50,
+    "unique_postings_analysed": 50,
+    "duplicates_removed": 0,
+    "confidence_thresholds_used": "High: >= 20 supporting postings with consistent evidence; Medium: 8-19 postings or partial disclosure; Low: < 8 postings or thin/incomplete evidence.",
+    "assumptions": [],
+    "missing_data": [],
+    "api_limitations": [
+      "Public Jobs API responses may return snippet descriptions rather than full HTML job pages; skills appearing only outside returned snippets are not visible."
+    ],
+    "errors": [],
+    "audit_log": [
+      "[2026-12-12 18:47:39 UTC] Intake received request: 'Find engineers in Texas.'.",
+      "[2026-12-12 18:47:42 UTC] Clarity check: is_request_clear=False (The role 'engineers' is too generic without a specific engineering discipline, and 'Texas' is too broad as a location without a specific city or region.)",
+      "[2026-12-12 18:47:42 UTC] Graph paused at clarify_request and resumed with 2 non-empty answer(s) out of 2 question(s).",
+      "Refined search target -> role='Software Engineer', location='Austin, Texas'.",
+      "[2026-12-12 18:47:44 UTC] Drafted search plan: primary='Software Engineer', alternatives=['Software Developer', 'Full Stack Engineer', 'Applications Engineer'], location='Austin, Texas', country='us'.",
+      "[2026-12-12 18:47:49 UTC] Search attempt 1 executed tool calls [search_jobs({'location': 'Austin, Texas', 'job_title': 'Software Engineer', 'country_code': 'us', 'results_limit': 50, 'max_days_old': 30})] and retrieved 50 posting(s) (cumulative raw: 50).",
+      "[2026-12-12 18:47:49 UTC] Deduplication complete: 50 unique postings retained from 50 raw (0 duplicates removed).",
+      "[2026-12-12 18:47:49 UTC] Posting count check passed: 50 >= threshold (10). Proceeding to market analysis.",
+      "[2026-12-12 18:47:49 UTC] Quantitative analysis complete across 50 unique postings (salary disclosed: 12.0%, skills extracted: 11)."
+    ]
+  },
+  "evidence_urls": [
+    "https://www.adzuna.com/land/ad/5996272974?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+    "https://www.adzuna.com/land/ad/5996272946?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=94B383DE8325A9C39CCF333A8B7EE119C0489865",
+    "https://www.adzuna.com/land/ad/5975947797?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB",
+    "https://www.adzuna.com/land/ad/5994772344?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16",
+    "https://www.adzuna.com/land/ad/5996233668?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=3DEFFA7812012CFBA687245655CD15B220ED94EE",
+    "https://www.adzuna.com/land/ad/5994422570?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=63B44792F286656440A774E891C2791392ECF23C",
+    "https://www.adzuna.com/land/ad/5996234281?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F",
+    "https://www.adzuna.com/land/ad/5994772126?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E",
+    "https://www.adzuna.com/land/ad/5988225894?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=40AC158D593C42797A60AA3CA9BF05CACFA93097",
+    "https://www.adzuna.com/land/ad/5989975507?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E",
+    "https://www.adzuna.com/land/ad/5993735106?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=C32B515D653F5867B22031DD6F359542E21D593B",
+    "https://www.adzuna.com/land/ad/5989978241?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=C4BF270DDF0C38184876F591398B439EE3CED0D8",
+    "https://www.adzuna.com/land/ad/5989973342?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=EFC2A2323786B7266FDF7ED056E9DC8A0D0A0D77",
+    "https://www.adzuna.com/land/ad/5973283151?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=57C5002DEFA5F7C2E6857BECFF919DC50276F9E4",
+    "https://www.adzuna.com/land/ad/5993502432?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=143F062D15A00E37DEAE033D9EA211AF161881F6",
+    "https://www.adzuna.com/land/ad/5983861164?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=0E915A38469B2F13FCC57070AB52C9D2EE30B7DF",
+    "https://www.adzuna.com/land/ad/5983862005?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=C275CC30AA5BAD6F0F8A3EC4C749C433DE1E0F87",
+    "https://www.adzuna.com/land/ad/5993502929?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=CFC48408EA3402BB00CE815EBE30832C75976575",
+    "https://www.adzuna.com/land/ad/5983861431?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=526FDBD496880D831B4C5DF210C01FD9B3377E0A",
+    "https://www.adzuna.com/land/ad/5993502952?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=93D269F7C53DA35572CB8DA0CDD24A277DA78FBB",
+    "https://www.adzuna.com/land/ad/5993502930?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=A1E9C53351C9B56FA4BD63F782B1AAED74743185",
+    "https://www.adzuna.com/land/ad/5993502129?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=354CB57DB135CD2BED195115F74160853AF67241",
+    "https://www.adzuna.com/land/ad/5993502878?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=4E3022AD0CD6F3F8250A8D6EFB7F10D65D6557B9",
+    "https://www.adzuna.com/land/ad/5988076392?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=A47EFB34E7079FFAE32AF0BA36331256885018D6",
+    "https://www.adzuna.com/land/ad/5998555187?se=0sv0hVz28RGZn_q2ECjUWg&utm_medium=api&utm_source=f7f82bc8&v=744AA0AD3B85667B5DBBE1204EB198EB71ECD8BF"
+  ]
+}

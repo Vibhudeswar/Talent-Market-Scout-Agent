@@ -1,0 +1,394 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-12T18:46:32.978871+00:00",
+  "summary": "The Bangalore market for Data Analysts shows steady activity with 50 unique postings analysed out of 213 reported listings. Compensation data indicates a middle 50 percent salary range of INR 1,100,000 to INR 1,450,000 annually. Key technical requirements centre on SQL, Data Modeling, and Python.",
+  "demand_summary": {
+    "api_total_reported": 213,
+    "postings_retrieved": 50,
+    "unique_postings_analysed": 50,
+    "duplicates_removed": 0,
+    "recent_postings_7d": 16,
+    "recent_postings_30d": 49,
+    "unknown_date_count": 0,
+    "location_distribution": {
+      "Bangalore, Karnataka": 46,
+      "Richmond Town, Bangalore": 2,
+      "Indiranagar, Bangalore": 1,
+      "Ramakrishna Hegde Nagar, Bangalore": 1
+    },
+    "category_distribution": {
+      "IT Jobs": 39,
+      "Accounting & Finance Jobs": 4,
+      "Scientific & QA Jobs": 2,
+      "Teaching Jobs": 1,
+      "Consultancy Jobs": 1,
+      "Engineering Jobs": 1,
+      "Hospitality & Catering Jobs": 1,
+      "Energy, Oil & Gas Jobs": 1
+    },
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "posting_count": 3,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst",
+          "Senior Data Analyst",
+          "BI/Data Analyst - Power Platform"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=f7f82bc8",
+          "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=f7f82bc8",
+          "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "Smiths Detection",
+        "posting_count": 2,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst",
+          "Senior Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=f7f82bc8",
+          "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "IBM",
+        "posting_count": 2,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=f7f82bc8",
+          "https://www.adzuna.in/details/5982438950?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "Euromonitor",
+        "posting_count": 2,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "(Senior) Data Analyst",
+          "Senior Data Analyst, Ingredients (6 Months Fixed Contract)"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=f7f82bc8",
+          "https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "HyrHub",
+        "posting_count": 2,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Clinical Data Analyst",
+          "Senior Clinical Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5964494066?utm_medium=api&utm_source=f7f82bc8",
+          "https://www.adzuna.in/details/5963084588?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "India\u2019s first online school",
+        "posting_count": 1,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "ascendion",
+        "posting_count": 1,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "Gururo",
+        "posting_count": 1,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "Fam",
+        "posting_count": 1,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/5964774530?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      },
+      {
+        "company": "Kyndryl",
+        "posting_count": 1,
+        "locations": [
+          "Bangalore, Karnataka"
+        ],
+        "job_titles": [
+          "Data Analyst"
+        ],
+        "sample_urls": [
+          "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=f7f82bc8"
+        ]
+      }
+    ],
+    "undisclosed_company_count": 0,
+    "evidence_notes": [
+      "Analysed 50 unique postings out of 50 retrieved (0 duplicates removed).",
+      "The Jobs API reported 213 total matching listings across queried indices."
+    ]
+  },
+  "salary_summary": {
+    "currency": "INR",
+    "period": "annual",
+    "disclosed_count": 6,
+    "disclosed_percentage": 12.0,
+    "minimum": 600000.0,
+    "percentile_25": 1100000.0,
+    "median": 1100000.0,
+    "percentile_75": 1450000.0,
+    "maximum": 2000000.0,
+    "middle_50_range": "\u20b91,100,000 \u2013 \u20b91,450,000 (annual)",
+    "sufficient_data": true,
+    "conversion_notes": [
+      "Calculated statistics from 5 comparable INR annual posting(s) using posting midpoints for percentiles and observed min/max bounds."
+    ],
+    "excluded_count": 1,
+    "exclusion_reasons": [
+      "Excluded incompatible currency/period subsets from main summary to avoid mixing: 1 (INR/monthly)."
+    ]
+  },
+  "top_skills": [
+    {
+      "skill_name": "SQL",
+      "posting_count": 4,
+      "percentage_of_postings": 8.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 4,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Data Modeling",
+      "posting_count": 3,
+      "percentage_of_postings": 6.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 3,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Power BI",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Python",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "ETL / ELT",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 1,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Statistics",
+      "posting_count": 2,
+      "percentage_of_postings": 4.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 2,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Apache Spark",
+      "posting_count": 1,
+      "percentage_of_postings": 2.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Databricks",
+      "posting_count": 1,
+      "percentage_of_postings": 2.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Agile / Scrum",
+      "posting_count": 1,
+      "percentage_of_postings": 2.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Azure",
+      "posting_count": 1,
+      "percentage_of_postings": 2.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    },
+    {
+      "skill_name": "Data Visualization",
+      "posting_count": 1,
+      "percentage_of_postings": 2.0,
+      "required_count": 0,
+      "preferred_count": 0,
+      "unspecified_count": 1,
+      "source_type": "extracted"
+    }
+  ],
+  "insights": [
+    {
+      "finding": "SQL is the most frequently requested core skill across the analyzed listings.",
+      "confidence": "Low",
+      "supporting_postings_count": 4,
+      "evidence": "SQL was found in 4 postings representing 8.0 percent of the sample.",
+      "source_urls": [
+        "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=f7f82bc8",
+        "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=f7f82bc8"
+      ]
+    },
+    {
+      "finding": "Data Modeling is a prominent recurring skill requirement for open roles.",
+      "confidence": "Low",
+      "supporting_postings_count": 3,
+      "evidence": "Data Modeling was identified in 3 postings representing 6.0 percent of the sample.",
+      "source_urls": [
+        "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=f7f82bc8",
+        "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=f7f82bc8"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "suggested_salary_band": "\u20b91,100,000 \u2013 \u20b91,450,000 (annual)",
+    "salary_band_supported": true,
+    "top_skills_to_highlight": [
+      "SQL",
+      "Data Modeling",
+      "Power BI",
+      "Python",
+      "ETL / ELT"
+    ],
+    "rationale": "Sufficient salary disclosure from the analyzed postings supports a middle 50 percent band of INR 1,100,000 to INR 1,450,000, and alignment with top technical skills like SQL and Data Modeling will attract qualified applicants."
+  },
+  "hiring_outlook": {
+    "outlook": "Competitive",
+    "reason": "There are 50 unique postings analysed out of 213 reported listings, reflecting moderate market demand relative to candidate supply."
+  },
+  "run_notes": {
+    "original_request": "Find Data Analyst jobs in Bangalore.",
+    "clarification_questions": [],
+    "clarification_answers": {},
+    "search_queries": [
+      "Attempt 1: Data Analyst @ Bangalore (country=in)"
+    ],
+    "search_attempts": 1,
+    "postings_retrieved": 50,
+    "unique_postings_analysed": 50,
+    "duplicates_removed": 0,
+    "confidence_thresholds_used": "High: >= 20 supporting postings with consistent evidence; Medium: 8-19 postings or partial disclosure; Low: < 8 postings or thin/incomplete evidence.",
+    "assumptions": [],
+    "missing_data": [],
+    "api_limitations": [
+      "Public Jobs API responses may return snippet descriptions rather than full HTML job pages; skills appearing only outside returned snippets are not visible."
+    ],
+    "errors": [],
+    "audit_log": [
+      "[2026-12-12 18:46:20 UTC] Intake received request: 'Find Data Analyst jobs in Bangalore.'.",
+      "[2026-12-12 18:46:22 UTC] Clarity check: is_request_clear=True (The request specifies a clear role (Data Analyst) and a specific city location (Bangalore), which are sufficient for a live API search.)",
+      "[2026-12-12 18:46:23 UTC] Drafted search plan: primary='Data Analyst', alternatives=['Business Data Analyst', 'Data Analytics Specialist', 'Junior Data Analyst'], location='Bangalore', country='in'.",
+      "[2026-12-12 18:46:28 UTC] Search attempt 1 executed tool calls [search_jobs({'country_code': 'in', 'location': 'Bangalore', 'job_title': 'Data Analyst', 'max_days_old': 30, 'results_limit': 50})] and retrieved 50 posting(s) (cumulative raw: 50).",
+      "[2026-12-12 18:46:28 UTC] Deduplication complete: 50 unique postings retained from 50 raw (0 duplicates removed).",
+      "[2026-12-12 18:46:28 UTC] Posting count check passed: 50 >= threshold (10). Proceeding to market analysis.",
+      "[2026-12-12 18:46:28 UTC] Quantitative analysis complete across 50 unique postings (salary disclosed: 12.0%, skills extracted: 11)."
+    ]
+  },
+  "evidence_urls": [
+    "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5982438950?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5964774530?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5991319463?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5973111570?utm_medium=api&utm_source=f7f82bc8",
+    "https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=f7f82bc8"
+  ]
+}
